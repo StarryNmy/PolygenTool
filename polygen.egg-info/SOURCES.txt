@@ -1,0 +1,11 @@
+README.md
+setup.py
+polygen/__init__.py
+polygen/data_utils.py
+polygen/model_test.py
+polygen/modules.py
+polygen.egg-info/PKG-INFO
+polygen.egg-info/SOURCES.txt
+polygen.egg-info/dependency_links.txt
+polygen.egg-info/requires.txt
+polygen.egg-info/top_level.txt
